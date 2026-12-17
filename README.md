@@ -1,3 +1,5 @@
+<img src="icon.png" alt="Daydrop icon" width="96" height="96">
+
 # Daydrop
 
 A calm task manager built around My Day. Plan your day, organise lists and sync your tasks across devices, or work with them from the command line.
