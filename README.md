@@ -1,4 +1,7 @@
-<img src="icon.png" alt="Daydrop icon" width="96" height="96">
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="icon-dark.png">
+  <img src="icon.png" alt="Daydrop icon" width="96" height="96">
+</picture>
 
 # Daydrop
 
